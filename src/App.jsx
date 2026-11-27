@@ -5,7 +5,7 @@ import Header from "./components/Header/Header";
 import About from "./pages/About";
 import Home from "./pages/Home";
 import Housing from "./pages/Housing";
-import NotFound from "./pages/NotFound";
+import NotFound from "./pages/NotFound/NotFound";
 
 const App = () => {
 	return (

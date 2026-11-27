@@ -1,0 +1,23 @@
+.mainContainer {
+	display: flex;
+	flex-direction: column;
+	align-content: center;
+	align-items: center;
+	justify-content: space-around;
+	text-align: center;
+	color: #ff6060;
+}
+
+.title {
+	font-size: 18rem;
+	font-weight: 700;
+}
+
+.paragraph {
+	font-size: 2rem;
+}
+
+.link {
+	color: black;
+	text-decoration: underline;
+}
