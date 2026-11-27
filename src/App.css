@@ -1,6 +1,22 @@
-body {
+:root {
+	--bg-body: #000000;
+	--bg-main: #ffffff;
+	--text-white: #ffffff;
+	--text-black: #000000;
+	--text-orange: #ff6060;
+
 	font-family: "Montserrat", sans-serif;
-	background-color: black;
+	font-size: 16px;
+	font-weight: 500;
+	color: var(--text-black);
+
+	@media (max-width: 767px) {
+		font-size: 14px;
+	}
+}
+
+body {
+	background-color: var(--bg-body);
 	display: flex;
 	justify-content: center;
 	margin: 0;
@@ -16,7 +32,7 @@ header,
 main,
 footer {
 	padding: 2rem;
-	background-color: white;
+	background-color: var(--bg-main);
 }
 
 main {

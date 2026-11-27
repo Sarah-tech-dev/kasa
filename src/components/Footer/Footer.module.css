@@ -3,15 +3,16 @@ footer {
 	flex-direction: column;
 	align-items: center;
 	text-align: center;
-	background-color: black;
-	color: white;
-	p {
-		word-break: keep-all;
-		margin-top: 1rem;
-	}
+	background-color: var(--bg-body);
+	color: var(--text-white);
 }
 
 .logo {
 	width: 122px;
 	height: 39px;
+}
+
+.paragraph {
+	word-break: keep-all;
+	margin-top: 1rem;
 }
