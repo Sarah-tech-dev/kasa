@@ -1,16 +1,14 @@
-import { Link } from "react-router";
+import { NavLink } from "react-router";
 import logo from "../../assets/logo.png";
 import styles from "./Header.module.css";
 
 const Header = () => {
 	return (
 		<header>
-			<div>
-				<img src={logo} alt="Kasa" className={styles.logo} />
-			</div>
+			<img src={logo} alt="Kasa" className={styles.logo} />
 			<nav>
-				<Link to="/">Accueil</Link>
-				<Link to="/about">A propos</Link>
+				<NavLink to="/">Accueil</NavLink>
+				<NavLink to="/about">A propos</NavLink>
 			</nav>
 		</header>
 	);
