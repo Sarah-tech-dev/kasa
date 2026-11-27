@@ -1,19 +1,19 @@
-.logo {
-	width: 210px;
-	height: 68px;
-}
-
 header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 }
 
-a {
+.logo {
+	width: 210px;
+	height: 68px;
+}
+
+.link {
 	margin-left: 2rem;
 }
 
-@media (max-width: 576px) {
+@media (max-width: 767px) {
 	.logo {
 		width: 145px;
 		height: 47px;

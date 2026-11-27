@@ -7,8 +7,12 @@ const Header = () => {
 		<header>
 			<img src={logo} alt="Kasa" className={styles.logo} />
 			<nav>
-				<NavLink to="/">Accueil</NavLink>
-				<NavLink to="/about">A propos</NavLink>
+				<NavLink to="/" className={styles.link}>
+					Accueil
+				</NavLink>
+				<NavLink to="/about" className={styles.link}>
+					A propos
+				</NavLink>
 			</nav>
 		</header>
 	);
