@@ -1,12 +1,10 @@
-import logo from "../../assets/logo2.png";
+import logo from "../../assets/logo-white.png";
 import styles from "./Footer.module.css";
 
 const Footer = () => {
 	return (
 		<footer>
-			<div>
-				<img src={logo} alt="Kasa" className={styles.logo} />
-			</div>
+			<img src={logo} alt="Kasa" className={styles.logo} />
 			<p>© 2020 Kasa. All rights reserved</p>
 		</footer>
 	);

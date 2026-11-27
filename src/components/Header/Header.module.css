@@ -3,9 +3,19 @@
 	height: 68px;
 }
 
-@media (max-width: 767px) {
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+a {
+	margin-left: 2rem;
+}
+
+@media (max-width: 576px) {
 	.logo {
-		width: 145;
+		width: 145px;
 		height: 47px;
 	}
 }
