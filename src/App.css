@@ -1,7 +1,8 @@
 :root {
 	--bg-body: #000000;
 	--bg-main: #ffffff;
-	--bg-housing-home: #f6f6f6;
+	--bg-text-content: #f6f6f6;
+	--bg-collapse: #ff6060;
 	--text-white: #ffffff;
 	--text-black: #000000;
 	--text-orange: #ff6060;
@@ -53,5 +54,15 @@ nav {
 	a.active {
 		text-decoration: underline;
 		font-weight: bold;
+	}
+}
+
+button {
+	font-family: inherit;
+}
+
+@media (max-width: 767px) {
+	main {
+		padding: 0 1rem;
 	}
 }

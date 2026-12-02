@@ -2,7 +2,7 @@ import "./App.css";
 import { Route, Routes } from "react-router";
 import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
-import About from "./pages/About";
+import About from "./pages/About/About";
 import Home from "./pages/Home/Home";
 import Housing from "./pages/Housing";
 import NotFound from "./pages/NotFound/NotFound";

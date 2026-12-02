@@ -1,0 +1,57 @@
+.collapse {
+	margin-bottom: 2rem;
+}
+
+.trigger {
+	cursor: pointer;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	width: 100%;
+	padding: 1rem;
+	border: none;
+	border-radius: 5px;
+	background-color: var(--bg-collapse);
+	color: var(--text-white);
+	font-size: 1.7rem;
+	font-weight: 700;
+	text-align: left;
+}
+
+.arrow {
+	width: 16px;
+	height: 16px;
+	border-top: 4px solid var(--text-white);
+	border-right: 4px solid var(--text-white);
+	transform: rotate(-45deg);
+	transition: transform 0.2s ease;
+}
+
+.arrowOpen {
+	transform: rotate(-225deg);
+}
+
+.panel {
+	display: grid;
+	grid-template-rows: 0fr;
+	transition: grid-template-rows 0.3s ease;
+}
+
+.panelOpen {
+	grid-template-rows: 1fr;
+}
+
+.panelInner {
+	min-height: 0;
+	overflow: hidden;
+}
+
+.panelContent {
+	margin: 0;
+	padding: 1.3rem;
+	border-radius: 0 0 5px 5px;
+	background-color: var(--bg-text-content);
+	font-size: 1.2rem;
+	line-height: 1.5;
+}
