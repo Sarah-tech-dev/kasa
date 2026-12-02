@@ -43,7 +43,7 @@
 }
 
 .housingContainer {
-	background-color: var(--bg-housing-home);
+	background-color: var(--bg-text-content);
 	border-radius: 20px;
 	margin: 2rem 0;
 	padding: 2rem;
