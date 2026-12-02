@@ -1,6 +1,7 @@
 :root {
 	--bg-body: #000000;
 	--bg-main: #ffffff;
+	--bg-housing-home: #f6f6f6;
 	--text-white: #ffffff;
 	--text-black: #000000;
 	--text-orange: #ff6060;
@@ -31,12 +32,11 @@ body {
 header,
 main,
 footer {
-	padding: 2rem;
 	background-color: var(--bg-main);
 }
 
 main {
-	height: 100%;
+	padding: 0 5rem;
 }
 
 ul,

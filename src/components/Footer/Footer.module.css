@@ -5,6 +5,7 @@ footer {
 	text-align: center;
 	background-color: var(--bg-body);
 	color: var(--text-white);
+	padding: 3rem;
 }
 
 .logo {
