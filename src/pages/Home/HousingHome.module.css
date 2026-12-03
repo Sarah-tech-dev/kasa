@@ -12,6 +12,11 @@
 	object-fit: cover;
 }
 
+.housingLink {
+	display: block;
+	height: 100%;
+}
+
 .housingTitle {
 	position: absolute;
 	bottom: 20px;

@@ -1,0 +1,77 @@
+import { useEffect, useState } from "react";
+import { useParams } from "react-router";
+import activeStar from "../../assets/star-active.svg";
+import inactiveStar from "../../assets/star-inactive.svg";
+import Collapse from "../../components/Collapse/Collapse";
+import styles from "./Housing.module.css";
+
+const Housing = () => {
+	const { id } = useParams();
+	const [housing, setHousing] = useState(null);
+	useEffect(() => {
+		fetch(`http://localhost:8080/api/properties/${id}`)
+			.then((response) => response.json())
+			.then((data) => setHousing(data));
+	}, [id]);
+
+	if (housing === null) {
+		return <main>Chargement du logement...</main>;
+	}
+
+	const stars = [1, 2, 3, 4, 5];
+
+	// todo : caroussel
+	return (
+		<main className={styles.mainContainer}>
+			<img src={housing.cover} alt={housing.title} className={styles.picture} />
+			<div className={styles.subContainer}>
+				<div className={styles.titleContainer}>
+					<h3 className={styles.title}>{housing.title}</h3>
+					<p className={styles.location}>{housing.location}</p>
+					<div className={styles.tagContainer}>
+						{housing.tags.map((tag) => (
+							<p key={tag} className={styles.tag}>
+								{tag}
+							</p>
+						))}
+					</div>
+				</div>
+				<div className={styles.hostContainer}>
+					<div className={styles.rating}>
+						{stars.map((position) => (
+							<img
+								key={position}
+								src={
+									position <= Number(housing.rating) ? activeStar : inactiveStar
+								}
+								alt=""
+								className={styles.star}
+							/>
+						))}
+						<span className="srOnly">{`Note de ${housing.rating} sur 5`}</span>
+					</div>
+					<div className={styles.hostDetails}>
+						<p className={styles.hostName}>{housing.host.name}</p>
+						<img
+							src={housing.host.picture}
+							alt={housing.host.name}
+							className={styles.hostPicture}
+						/>
+					</div>
+				</div>
+			</div>
+			<div className={styles.descriptionContainer}>
+				<Collapse
+					title="Description"
+					content={housing.description}
+				/>
+				<Collapse
+					title="Equipements"
+					content={housing.equipments}
+				/>
+			</div>
+		</main>
+	);
+};
+
+export default Housing;

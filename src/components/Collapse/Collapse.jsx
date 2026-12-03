@@ -1,7 +1,7 @@
 import { useState } from "react";
 import styles from "./Collapse.module.css";
 
-const Collapse = ({ title, text }) => {
+const Collapse = ({ title, content }) => {
 	const [isOpen, setIsOpen] = useState(false);
 
 	const toggleCollapse = () => {
@@ -10,19 +10,28 @@ const Collapse = ({ title, text }) => {
 		});
 	};
 
+	const panelContent =
+		typeof content === "string" ? (
+			<p className={styles.panelContent}>{content}</p>
+		) : (
+			<ul className={styles.panelContent}>
+				{content.map((item) => (
+					<li key={item}>{item}</li>
+				))}
+			</ul>
+		);
+
 	return (
-		<li className={styles.collapse}>
+		<div className={styles.collapse}>
 			<button type="button" onClick={toggleCollapse} className={styles.trigger}>
 				<span>{title}</span>
 				<span className={`${styles.arrow} ${isOpen ? styles.arrowOpen : ""}`} />
 			</button>
 
 			<div className={`${styles.panel} ${isOpen ? styles.panelOpen : ""}`}>
-				<div className={styles.panelInner}>
-					<p className={styles.panelContent}>{text}</p>
-				</div>
+				<div className={styles.panelInner}>{panelContent}</div>
 			</div>
-		</li>
+		</div>
 	);
 };
 
