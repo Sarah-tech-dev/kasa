@@ -1,0 +1,63 @@
+.slideshowContainer {
+	position: relative;
+	height: 415px;
+	border-radius: 15px;
+	overflow: hidden;
+}
+
+.picture {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 15px;
+}
+
+.arrow {
+	width: 47px;
+	height: 80px;
+}
+
+.previousBtn,
+.nextBtn {
+	cursor: pointer;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 1;
+	background: none;
+	border: none;
+	padding: 0;
+	margin: 0;
+	font: inherit;
+	color: inherit;
+}
+
+.previousBtn {
+	left: 2%;
+}
+
+.nextBtn {
+	right: 2%;
+}
+
+.counter {
+	position: absolute;
+	bottom: 3%;
+	left: 50%;
+	transform: translateX(-50%);
+	margin: 0;
+	color: var(--text-white);
+	font-size: 1.2rem;
+}
+
+@media (max-width: 767px) {
+	.slideshowContainer {
+		height: 255px;
+	}
+
+	.arrow {
+		width: 24px;
+		height: 24px;
+	}
+}

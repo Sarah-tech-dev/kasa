@@ -3,6 +3,7 @@ import { useParams } from "react-router";
 import activeStar from "../../assets/star-active.svg";
 import inactiveStar from "../../assets/star-inactive.svg";
 import Collapse from "../../components/Collapse/Collapse";
+import Slideshow from "../../components/Slideshow/Slideshow";
 import styles from "./Housing.module.css";
 
 const Housing = () => {
@@ -20,10 +21,9 @@ const Housing = () => {
 
 	const stars = [1, 2, 3, 4, 5];
 
-	// todo : caroussel
 	return (
 		<main className={styles.mainContainer}>
-			<img src={housing.cover} alt={housing.title} className={styles.picture} />
+			<Slideshow key={housing.id} pictures={housing.pictures} />
 			<div className={styles.subContainer}>
 				<div className={styles.titleContainer}>
 					<h3 className={styles.title}>{housing.title}</h3>
@@ -62,10 +62,13 @@ const Housing = () => {
 			</div>
 			<div className={styles.descriptionContainer}>
 				<Collapse
+					key={`description-${housing.id}`}
 					title="Description"
 					content={housing.description}
 				/>
+
 				<Collapse
+					key={`equipments-${housing.id}`}
 					title="Equipements"
 					content={housing.equipments}
 				/>
