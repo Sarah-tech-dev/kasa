@@ -13,16 +13,15 @@ const About = () => {
 					className={styles.homeImage}
 				/>
 			</div>
-			<ul className={styles.content}>
-				{content.map((content) => (
+			<div className={styles.content}>
+				{content.map((item) => (
 					<Collapse
-						key={content.id}
-						id={content.id}
-						title={content.title}
-						text={content.text}
-					></Collapse>
+						key={item.id}
+						title={item.title}
+						content={item.text}
+					/>
 				))}
-			</ul>
+			</div>
 		</main>
 	);
 };

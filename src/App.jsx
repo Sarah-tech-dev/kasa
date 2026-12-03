@@ -4,7 +4,7 @@ import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
 import About from "./pages/About/About";
 import Home from "./pages/Home/Home";
-import Housing from "./pages/Housing";
+import Housing from "./pages/Housing/Housing";
 import NotFound from "./pages/NotFound/NotFound";
 
 const App = () => {
