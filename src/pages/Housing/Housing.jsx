@@ -48,7 +48,7 @@ const Housing = () => {
 			<Slideshow key={housing.id} pictures={housing.pictures} />
 			<div className={styles.subContainer}>
 				<div className={styles.titleContainer}>
-					<h3 className={styles.title}>{housing.title}</h3>
+					<h1 className={styles.title}>{housing.title}</h1>
 					<p className={styles.location}>{housing.location}</p>
 					<div className={styles.tagContainer}>
 						{housing.tags.map((tag) => (

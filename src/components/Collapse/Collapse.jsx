@@ -23,10 +23,18 @@ const Collapse = ({ title, content }) => {
 
 	return (
 		<div className={styles.collapse}>
-			<button type="button" onClick={toggleCollapse} className={styles.trigger}>
-				<span>{title}</span>
-				<span className={`${styles.arrow} ${isOpen ? styles.arrowOpen : ""}`} />
-			</button>
+			<h2>
+				<button
+					type="button"
+					onClick={toggleCollapse}
+					className={styles.trigger}
+				>
+					<span>{title}</span>
+					<span
+						className={`${styles.arrow} ${isOpen ? styles.arrowOpen : ""}`}
+					/>
+				</button>
+			</h2>
 
 			<div className={`${styles.panel} ${isOpen ? styles.panelOpen : ""}`}>
 				<div className={styles.panelInner}>{panelContent}</div>

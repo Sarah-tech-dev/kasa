@@ -6,20 +6,13 @@ import { content } from "./Content";
 const About = () => {
 	return (
 		<main className={styles.mainContainer}>
+			<h1 className="srOnly">À propos de Kasa</h1>
 			<div className={styles.banner}>
-				<img
-					src={image}
-					alt="Paysage de montagne"
-					className={styles.homeImage}
-				/>
+				<img src={image} alt="" className={styles.homeImage} />
 			</div>
 			<div className={styles.content}>
 				{content.map((item) => (
-					<Collapse
-						key={item.id}
-						title={item.title}
-						content={item.text}
-					/>
+					<Collapse key={item.id} title={item.title} content={item.text} />
 				))}
 			</div>
 		</main>
