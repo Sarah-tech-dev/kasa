@@ -4,7 +4,7 @@ import styles from "./NotFound.module.css";
 const NotFound = () => {
 	return (
 		<main className={styles.mainContainer}>
-			<h2 className={styles.title}>404</h2>
+			<h1 className={styles.title}>404</h1>
 			<p className={styles.paragraph}>
 				Oups! La page que vous demandez n'existe pas.
 			</p>
