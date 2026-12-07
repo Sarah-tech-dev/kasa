@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import image from "../../assets/home-image.png";
+import Card from "../../components/Card/Card";
 import styles from "./Home.module.css";
-import HousingHome from "./HousingHome";
 
 const Home = () => {
 	const [housingList, setHousingList] = useState([]);
@@ -30,16 +30,16 @@ const Home = () => {
 				<h1 className={styles.homeTitle}>Chez vous, partout et ailleurs</h1>
 			</div>
 			{errorMessage && <p>{errorMessage}</p>}
-			<ul className={styles.housingContainer}>
+			<div className={styles.housingContainer}>
 				{housingList.map((housing) => (
-					<HousingHome
+					<Card
 						key={housing.id}
 						id={housing.id}
 						title={housing.title}
 						cover={housing.cover}
-					></HousingHome>
+					/>
 				))}
-			</ul>
+			</div>
 		</main>
 	);
 };
