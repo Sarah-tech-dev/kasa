@@ -1,23 +1,23 @@
-.housingItem {
+.card {
 	position: relative;
 	height: 340px;
 	border-radius: 16px;
 	overflow: hidden;
 }
 
-.housingPicture {
+.cardPicture {
 	display: block;
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
 }
 
-.housingLink {
+.cardLink {
 	display: block;
 	height: 100%;
 }
 
-.housingTitle {
+.cardTitle {
 	position: absolute;
 	bottom: 20px;
 	left: 20px;
