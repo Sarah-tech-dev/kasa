@@ -10,6 +10,7 @@
 	},
 	"formatter": {
 		"enabled": true,
+		"lineEnding": "crlf",
 		"indentStyle": "tab"
 	},
 	"linter": {

@@ -5,7 +5,7 @@ import { content } from "./Content";
 
 const About = () => {
 	return (
-		<main className={styles.mainContainer}>
+		<main>
 			<h1 className="srOnly">À propos de Kasa</h1>
 			<div className={styles.banner}>
 				<img src={image} alt="" className={styles.homeImage} />
