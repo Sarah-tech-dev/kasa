@@ -10,14 +10,14 @@ import NotFound from "./pages/NotFound/NotFound";
 const App = () => {
 	return (
 		<>
-			<Header></Header>
+			<Header />
 			<Routes>
 				<Route path="/" element={<Home />} />
 				<Route path="about" element={<About />} />
 				<Route path="/housing/:id/details" element={<Housing />} />
 				<Route path="*" element={<NotFound />} />
 			</Routes>
-			<Footer></Footer>
+			<Footer />
 		</>
 	);
 };

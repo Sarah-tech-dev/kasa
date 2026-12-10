@@ -42,6 +42,7 @@ const Housing = () => {
 	}
 
 	const stars = [1, 2, 3, 4, 5];
+	const [firstName, lastName] = housing.host.name.split(" ");
 
 	return (
 		<main className={styles.mainContainer}>
@@ -73,7 +74,11 @@ const Housing = () => {
 						<span className="srOnly">{`Note de ${housing.rating} sur 5`}</span>
 					</div>
 					<div className={styles.hostDetails}>
-						<p className={styles.hostName}>{housing.host.name}</p>
+						<p className={styles.hostName}>
+							{firstName}
+							<br />
+							{lastName}
+						</p>
 						<img
 							src={housing.host.picture}
 							alt={housing.host.name}

@@ -56,13 +56,11 @@
 .hostName {
 	font-size: 1.1rem;
 	color: var(--text-orange);
-	flex: 1;
 	text-align: end;
 	margin-right: 1rem;
 }
 
 .hostPicture {
-	flex: 1;
 	border-radius: 100%;
 	height: 64px;
 	width: 64px;
