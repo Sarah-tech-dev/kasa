@@ -10,6 +10,15 @@ const Collapse = ({ title, content }) => {
 		});
 	};
 
+	const isValidTitle = typeof title === "string" && title.trim().length > 0;
+	const isContentValid =
+		(typeof content === "string" && content.trim().length > 0) ||
+		Array.isArray(content);
+
+	if (!isValidTitle || !isContentValid) {
+		return <h2>Impossible de charger l'élément.</h2>;
+	}
+
 	const panelContent =
 		typeof content === "string" ? (
 			<p className={styles.panelContent}>{content}</p>
