@@ -24,4 +24,11 @@
 	width: 40%;
 	margin: 0;
 	color: var(--text-white);
+	font-size: 1.3rem;
+}
+
+@media (max-width: 767px) {
+	.cardTitle {
+		font-size: 1.1rem;
+	}
 }

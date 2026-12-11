@@ -1,5 +1,5 @@
 .mainContainer {
-	padding: 5rem;
+	padding: 0 5rem 5rem 5rem;
 }
 
 .subContainer {
@@ -25,6 +25,7 @@
 
 .tagContainer {
 	display: flex;
+	flex-wrap: wrap;
 	margin: 1rem 0;
 }
 
@@ -36,7 +37,7 @@
 	padding: 0.3rem 1.3rem;
 	text-align: center;
 	align-content: center;
-	margin-right: 1rem;
+	margin: 0.2rem 1rem 0.2rem 0rem;
 }
 
 .hostContainer {
@@ -92,10 +93,6 @@
 	.star {
 		height: 18px;
 		width: 18px;
-	}
-
-	.tagContainer {
-		flex-wrap: wrap;
 	}
 
 	.tag {
