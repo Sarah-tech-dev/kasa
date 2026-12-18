@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { beforeEach, expect, test } from "vitest";
-import Card from "./Card";
+import Card from "../components/Card/Card";
 
 const housing = {
 	id: "123abc",
