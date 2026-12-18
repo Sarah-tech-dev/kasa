@@ -1,7 +1,7 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { expect, test } from "vitest";
-import Collapse from "./Collapse";
-import styles from "./Collapse.module.css";
+import Collapse from "../components/Collapse/Collapse";
+import styles from "../components/Collapse/Collapse.module.css";
 
 const collapse = {
 	title: "Titre du bouton d'ouverture",
