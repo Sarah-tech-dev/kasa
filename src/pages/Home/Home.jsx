@@ -27,7 +27,7 @@ const Home = () => {
 		<main className={styles.mainContainer}>
 			<div className={styles.banner}>
 				<img src={image} alt="" className={styles.homeImage} />
-				<h1 className={styles.homeTitle}>Chez vous, partout et ailleurs</h1>
+				<h1 className={styles.homeTitle}>Chez vous, partout et ailleurs !</h1>
 			</div>
 			{errorMessage && <p>{errorMessage}</p>}
 			<div className={styles.housingContainer}>
